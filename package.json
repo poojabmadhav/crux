@@ -1,0 +1,14 @@
+{
+  "name": "crux",
+  "version": "1.0.0",
+  "description": "Email summarizer powered by Claude",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'",
+    "deploy": "vercel deploy --prod"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0",
+    "@sendgrid/mail": "^8.1.0"
+  }
+}
